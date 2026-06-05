@@ -24,7 +24,7 @@ Aplikasi pencarian cuaca menggunakan Open-Meteo API.
 - Open-Meteo API
 
 ## Expo Snack
-(Link Snack)
+[(Link Snack)](https://snack.expo.dev/@esaagapesby/weatherfinderbaru?platform=web)
 
 ## Screenshot
 <img width="738" height="1600" alt="ss1" src="https://github.com/user-attachments/assets/dd04d203-8c8c-491f-99a5-e753ed9cdc21" />
